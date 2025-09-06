@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirSecure Agent</string>
+    <string name="registro_exitoso">Registro exitoso</string>
+    <string name="error_registro">Error al registrar pasajero</string>
+    <string name="error_campo_vacio">Este campo es obligatorio</string>
+    <string name="error_tiempo_invalido">Tiempo debe ser mayor a 0</string>
+
+    <!-- Country array -->
+    <string-array name="countries">
+        <item>Seleccionar país</item>
+        <item>Estados Unidos</item>
+        <item>México</item>
+        <item>Guatemala</item>
+        <item>El Salvador</item>
+        <item>Honduras</item>
+        <item>Nicaragua</item>
+        <item>Costa Rica</item>
+        <item>Panamá</item>
+        <item>Colombia</item>
+        <item>Venezuela</item>
+        <item>Brasil</item>
+        <item>Argentina</item>
+        <item>Chile</item>
+        <item>Perú</item>
+        <item>Ecuador</item>
+        <item>Bolivia</item>
+        <item>Paraguay</item>
+        <item>Uruguay</item>
+        <item>España</item>
+        <item>Francia</item>
+        <item>Italia</item>
+        <item>Alemania</item>
+        <item>Reino Unido</item>
+        <item>Canadá</item>
+        <item>China</item>
+        <item>Japón</item>
+        <item>Corea del Sur</item>
+        <item>India</item>
+        <item>Australia</item>
+    </string-array>
+</resources>
+
